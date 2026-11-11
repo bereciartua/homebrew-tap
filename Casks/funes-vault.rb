@@ -1,8 +1,8 @@
 cask "funes-vault" do
-  version "0.5.1"
+  version "0.5.2"
   # Placeholder until the release is out: scripts/update-cask.sh fills in the
   # SHA-256 of the attested DMG (and refuses to keep anything else).
-  sha256 "f375fcdaa781952e1339f077d01b790c10c3672e581c228724635b55f3a8eef0"
+  sha256 "ab1879d5fc0e9cb73b8c47c6780752fcdb261b65bf3c1092f2d502e41434fd71"
 
   url "https://github.com/bereciartua/funes-vault-app/releases/download/v#{version}/FunesVault-#{version}.dmg"
   name "Funes Vault"
