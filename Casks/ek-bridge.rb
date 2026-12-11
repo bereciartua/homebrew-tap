@@ -1,6 +1,6 @@
 cask "ek-bridge" do
-  version "0.12.0"
-  sha256 "f8ded77509b22e0655eb5be880c12eeadfe6f3b94a3c6a52bb78d80e7aa3223c"
+  version "0.13.0"
+  sha256 "725a869722b08f1dd167ee8b9afacdce1c0ce9c7910917d727209f048ca955fb"
 
   url "https://github.com/bereciartua/ek-bridge/releases/download/v#{version}/EKBridge-#{version}.dmg"
   name "EK Bridge"
